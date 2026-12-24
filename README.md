@@ -6,7 +6,7 @@ network card's MAC address.
 One file, no dependencies, works in Node and the browser.
 
 ```js
-const ip6 = require('ipv6-classify');
+const ip6 = require('./ipv6-classify');
 
 ip6.classify('2002:c000:204::');
 // { type: '6to4 tunnel', note: 'tunnelled over IPv4, not native - usually slower than plain IPv4' }
